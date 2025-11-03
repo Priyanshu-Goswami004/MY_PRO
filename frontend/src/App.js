@@ -282,7 +282,7 @@ function App() {
                       />
                       <Tooltip 
                         contentStyle={{ 
-                          backgroundColor: '#1a1a1a', 
+                          backgroundColor: '#1a1a1aff', 
                           border: '1px solid #666',
                           borderRadius: '8px'
                         }} 
@@ -340,7 +340,7 @@ function App() {
                       </Pie>
                       <Tooltip 
                         contentStyle={{ 
-                          backgroundColor: '#1a1a1a', 
+                          backgroundColor: '#8a80d4ff', 
                           border: '1px solid #666',
                           borderRadius: '8px'
                         }} 
